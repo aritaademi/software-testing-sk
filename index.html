@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Random Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            text-align: center;
+            margin-top: 50px;
+        }
+        .box {
+            padding: 20px;
+            border: 2px solid #333;
+            display: inline-block;
+            border-radius: 10px;
+            background-color: #fff;
+        }
+        button {
+            padding: 10px 20px;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>Random Generator 🎲</h1>
+        <p id="randomText">Click the button to get something random!</p>
+        <button onclick="generateRandom()">Generate</button>
+    </div>
+
+    <script>
+        function generateRandom() {
+            const items = [
+                "You will have a great day!",
+                "Try learning something new today.",
+                "Drink more water 💧",
+                "Take a short break ☕",
+                "Code something fun 💻",
+                "Go for a walk 🚶"
+            ];
+
+            const randomIndex = Math.floor(Math.random() * items.length);
+            document.getElementById("randomText").innerText = items[randomIndex];
+        }
+    </script>
+
+</body>
+</html>
