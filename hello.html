@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Buggy Page</title>
+</head>
+<body>
+
+    <h1>Welcome!</h1>
+    <p id="message">Click the button below:</p>
+
+    <button onclick="changeText()">Click Me</button>
+
+    <script>
+        function changeText() {
+            document.getElementById("mesage").innerText = "You clicked the button!";
+        }
+    </script>
+
+</body>
+</html>
